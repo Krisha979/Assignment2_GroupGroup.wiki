@@ -6,3 +6,4 @@ Gaining proficiency in Git and GitHub is one of the most valuable outcomes. Work
 
 **#  What about this assignment would you change for the next section?**
 For the next section, I would Consider providing more detailed and structured documentation or tutorials on Git and GitHub for students, especially if they are new to these tools. Provide clear and concise explanations for each step, making sure to define any technical terms or concepts.
+![](https://github.com/Krisha979/Assignment2_GroupGroup/blob/95aedffb7c6457ffa8141ff7095abcb83d569b1d/src/main/resources/static/imgs/wiki_img_kma.jpg)
