@@ -4,7 +4,7 @@
 
 * [First Screenshot](https://github.com/Krisha979/Assignment2_GroupGroup/wiki/First-Screenshot)
 
-* [Second Screenshot]()
+* [Second Screenshot](https://github.com/Krisha979/Assignment2_GroupGroup/wiki/Second-Screenshot)
 
 * [Kin Shing Leung Answers](https://github.com/Krisha979/Assignment2_GroupGroup/wiki/KinShingLeung_Part3)
 
