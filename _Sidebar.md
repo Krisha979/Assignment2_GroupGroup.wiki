@@ -1,5 +1,7 @@
 **Assignment 2 Wiki**
 
+* [Home](https://github.com/Krisha979/Assignment2_GroupGroup/wiki)
+
 * [First Screenshot](https://github.com/Krisha979/Assignment2_GroupGroup/wiki/First-Screenshot)
 
 * [Second Screenshot]()
