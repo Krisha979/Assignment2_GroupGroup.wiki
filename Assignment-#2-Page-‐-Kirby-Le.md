@@ -33,7 +33,7 @@ permalink from the repository (see additional resources)
 Create another page and include the second screenshot, be sure the image has been added to your repository
 and is permalink from the repository (see additional resources)"
 
-We were asked to take three screen shots total throughout the assignment. Two screenshots of the web app in Part 1 plus one more screenshot in Part 2 when filtering for the milestone. However, it seems like we were only asked to post the first two screenshots in the Wiki as described above which caused some confusion on what to do with the third screenshot.
+We were asked to take three screen shots total throughout the assignment. Two screenshots of the web app in Part 1 plus one more screenshot in Part 2 when filtering for the milestone. However, it seems like we were only asked to post two of the screenshots in the Wiki as described above which caused some confusion on what to do with the third screenshot.
 
 These are things I likely should have asked for more clarification on before starting the project.
 
